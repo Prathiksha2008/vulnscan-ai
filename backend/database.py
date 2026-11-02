@@ -5,9 +5,9 @@ import os
 from datetime import datetime, timezone
 
 
-DATABASE_PATH = os.path.join(
-    os.path.dirname(__file__),
-    "vulnscan.db"
+DATABASE_PATH = os.getenv(
+    "DATABASE_PATH",
+    os.path.join(os.path.dirname(__file__), "vulnscan.db")
 )
 
 
